@@ -1,10 +1,10 @@
-flask
-gunicorn
-pandas
-pdfplumber
-python-docx
-docx2txt
-PyMuPDF
-spacy==3.7.2
-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1.tar.gz
+Flask==2.3.3
+gunicorn==21.2.0
+Werkzeug==2.3.7
+python-docx==1.1.0
+docx2txt==0.8
+PyMuPDF==1.23.6
+pandas==2.2.2
+numpy<2.0.0
+spacy[cpu]==3.7.2
 

@@ -1,0 +1,200 @@
+[
+  {
+    "event":"\u2018STS BW MAGNA.\n\n\n\nVOYAGE NO. PREVIOUS PORT POINT FORTIN\n\nTJARRIVAL - END OF SEA PASSAGE 28] VAPOUR LINE LEAK TEST FINISH] 19:47\n\n2|NOTICE OF READINESS.",
+    "start_time":"19:47",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"TENDERED| 29|NITROGEN PURG START] 19:52 _| 17\/11\/2024\n\n'S|PILOT ON BOARD - INBOUND FOR ANCHORING 30|NITROGEN PURGE FINISH] 20:10",
+    "start_time":"19:52",
+    "end_time":"20:10",
+    "duration_hours":0.3,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"20:47 | 17\/11\/2026\n\n\n\n5|VESSEL ANCHORED - INBOUND\n\n6|PILOT AWAY - INBOUND FOR ORIN\n\n7|ANCHOR AWEIGH\n\n8|PILOT ON BOARD - INBOUND FOR BERTHING\n\n\u20189\/TUGS ALONGSIDE \/ MADE FAST\n\nTO|FIRST LINE TO SHORE\n\nT1JALL FAST AT BERTH\n\n\n\n14|PLOT",
+    "start_time":"20:47",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"FSRU HOEGH GRACE DATE 15\/01\/2025\n\nVOYAGE NO. 24003 PREVIOUS PORT POINT FORTIN MASTER UITENDER K SANYAL\n\nTIME DATE\n\n5:00 | 15\/01\/2025 26|VAPOUR LINE LEAK TEST 15\/01\/2025\n\n15\/01\/2025\n\n: 33]BOG COUNTER READING RECORDED.\n\n: \u201834|B0G VALVE TOSHORE _\u2014|__COPEN|\n\n7510172025 '35|START LOADING UTILITIES (STORES, FW, OILS)",
+    "start_time":"5:00",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"=\n\n15\/01\/2025\n\n15\/01\/2025 [COMMUNICATION CHi 15\/01\/2025\n\n15\/01\/2025 15\/01\/2025\n\n1501\/2025 15\/01\/2025\n\n- 15\/01\/2025\n\n7570172025 | 15\/01\/2025\n\n15\/01\/2025 15\/01\/2025\n\n15\/01\/2025 15\/01\/2025\n\n: 15\/01\/2025\n\n15\/01\/2025, = [eJo [aes\n\n15\/01\/2025, = soilters\n\nQUID ARM CONNECTION START] 12:13 _",
+    "start_time":"12:13",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"2ovs\n\nAPOUR ARM CONNECTION \u2018START| 12:18",
+    "start_time":"12:18",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"[15\/01\/2025 15\/01\/2025 6) oil Lous\n\n24] VAPOUR ARM CONNECTION FINISH] 12:32 __",
+    "start_time":"12:32",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"[25|LiquiD Lu TEST \u2018START| 12:20 _| 15\/01\/2025 16\/01\/2025 2\/07 Jaocs\n\n| 26|LIQUID",
+    "start_time":"12:20",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"13.00 | 45\/01\/2025 46\/01\/2025\n\n27|VAPOUR LINE LEAK TEST START] 12:36 | 15\/01\/2025) 16\/01\/2025.",
+    "start_time":"12:36",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"STALLOWSKGNAL | 151025 | 13:15 13:35\n\nMid SHIP TO FSRU WARM ESD TESTED, FAILED OUE TO LOW SIGNAL STRENGTH ysmi0s",
+    "start_time":"13:15",
+    "end_time":"13:35",
+    "duration_hours":0.33,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"[PNEUMATIC ESD CARRIED OUT FSRU PHEUMATIC ESD FALED 15112005 | 1546 15:54",
+    "start_time":"15:54",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"| 17.07 1725\n\n~__|wr LSHFO | FIBER OPTIC LOOP BACK TEST ON SHIP'S SSL RESULT rsorr2005 | 1724 17:25\n\n= [Mt MGO 1501\/2005 | 1849 2015\n\n= |r.",
+    "start_time":"17:25",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"TIME DATE\n\nTJARRIVAL - END OF SEA PASSAGE \u201855|LIQUID ARM PURGING START| 17:08 | 24\/02\/2025)\n\n2|NOTICE OF READINESS: TENDERED)",
+    "start_time":"17:08",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"24\/02\/2025]\n\n'3|PILOT ON BOARD - INBOUND FOR S7\\Vi ARM PURGING \u2018START 17:08",
+    "start_time":"17:08",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"[24\/02\/2025\n\n4{ESCORT BOAT IN ATTENDANCE '58| VAPOUR ARM PURGING FINISH] 24\/02\/2025)\n\n'5|VESSEL ANCHORED - '59|BOG VALVE TO SHORE CLOSE] 15:44 | 24\/02\/2025)\n\n6|PILOT.",
+    "start_time":"15:44",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"= INBOUND IS FOR A ANCHORING \u201860|BOG COUNTER READING RECORDED 24\/02\/2025,\n\nT|ANCHOR A\\ \u201861|CLOSING CUSTODY TRANSFER START| 17:30 | 24\/02\/2025)",
+    "start_time":"17:30",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"\u20188|PILOT ON SOROS INBOUND FOR BERTHING 62|CLOSING CUSTODY TRANSFER | FINISH| 17:31 _| 24\/02\/2025!",
+    "start_time":"17:31",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":null,
+    "start_time":null,
+    "end_time":null,
+    "duration_hours":null,
+    "Total Laytime (hrs)":0.63,
+    "Allowed Laytime (hrs)":72.0,
+    "Laytime Remaining (hrs)":71.37,
+    "Laytime Consumed (hrs)":0.63,
+    "Laytime Utilization (%)":0.88
+  }
+]
