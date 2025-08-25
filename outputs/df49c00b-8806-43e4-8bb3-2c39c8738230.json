@@ -1,0 +1,90 @@
+[
+  {
+    "event":"14:52 \u20183h2\/2024\n\n27 |VAPOUR LINE LEAK TEST START] ae | a\/tzrauze SAIDRAINING ee",
+    "start_time":"14:52",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"at DATE 1-JAN-2025,\n\nVOYAGE NO. PREVIOUS PORT \u2018OMISALJ,CROATIA MASTER CAPT JITENDER KUMAR SANYAL\n\nTE\n\n4 28] VAPOUR LINE LEAK TEST FINISH] 1100\n\n2| TENDERED| 29| NITROGEN PURGE START| 11:00.",
+    "start_time":"11:00",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"'3)PILOT ON BOARD - INBOUND FOR ANCHORING '30|NITROGEN PURGE FINISH] 11:08\n\n\u201c|ESCORT BOAT IN ATTENDANCE.",
+    "start_time":"11:08",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"14:23\n\nVESSEL ANCHORED - INBOUND '32|OPENING CUSTODY TRANSFER INISH| 14:23\n\njBOUND FOR ANCHORING.",
+    "start_time":"14:23",
+    "end_time":"14:23",
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"'33|80G COUNTER READING RECORDED 41:23\n\n'34]BOG VALVE TO SHORE \u2018OPEN| 12:24\n\n35| START LOADING UTILITIES (STORES FW, OILS) :\n\n'36\/FINISH LOADING UTILITIES (STORES FW, OILS) 5\n\n37 | COMMUNICATION CHECK START| 9:24\n\n41\/ALL FAST AT BERTH \u201838 COMMUNICATION CHECK 9:24\n\nFWE.",
+    "start_time":"41:23",
+    "end_time":"12:24",
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"12:35\n\n16| NOTICE OF READINESS RECEIVED \u201843 ESD TRIP TEST (COLD) 12:50\n\n17|SAFETY CHECK",
+    "start_time":"12:35",
+    "end_time":"12:50",
+    "duration_hours":0.25,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"i iv \u201844|ESO TRIP TEST (COLD) 1254\n\n18|SAFETY CHECK \u201845|CARGO TANK PURGE 5\n\n19|PRE-OPERATIONS MEETING 46|CARGO TANK PURGE :\n\n20|PRE-OPERATIONS MEETING FINISH| '47|(CARGO TANK COOLDOWN :\n\nSTART, '48|CARGO TANK COOLDOWN = =\n\n\u201849|CARGO TRANSFER 13:00 76] :\n\n23] VAPOUR ARM CONNECTION START \u201850|FULL RATE 14:00 5\n\n|_24]VAPOUR ARM CONNECTION FINISH '51|",
+    "start_time":"13:00",
+    "end_time":"14:00",
+    "duration_hours":1.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":null,
+    "start_time":null,
+    "end_time":null,
+    "duration_hours":null,
+    "Total Laytime (hrs)":1.25,
+    "Allowed Laytime (hrs)":72.0,
+    "Laytime Remaining (hrs)":70.75,
+    "Laytime Consumed (hrs)":1.25,
+    "Laytime Utilization (%)":1.74
+  }
+]

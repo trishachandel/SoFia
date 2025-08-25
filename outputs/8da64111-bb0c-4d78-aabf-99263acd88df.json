@@ -1,0 +1,68 @@
+[
+  {
+    "event":"Share this document\nYou might also like\nVessel's\n \nName\nPort\nDate\nHours\nQuantity\nUnits\nEvents\n04\/05\/2018\n02:10  \nLoading  Master  &  Surveyor  INSPECTORATE  on  Board\n04\/05\/2018\n02:30  \nStarted  Take  Samples\n04\/05\/2018\n03:45  \nFinished  Take  Samples\n04\/05\/2018\n04:05  \nSend  Samples  from  Vessel  to  Shore\n04\/05\/2018\n04:10  \nTerminales  del  Per\u00fa  Authorizes  Vessel  entry  to  Its  Terminal\n04\/05\/2018\n04:24  \nUp  Starboard  Anchor\n04\/05\/2018\n06:30",
+    "start_time":"02:10",
+    "end_time":"02:30",
+    "duration_hours":0.33,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"Start  Key  Meeting\n04\/05\/2018\n07:00  \nFinish  Key  Meeting\n04\/05\/2018\n07:00  \nStart  Cargo  Hose  Connection  to  ship's  manifold  N\u00b03  (White  Line)\n04\/05\/2018\n07:10  \nStart  Ullages\n04\/05\/2018\n07:40  \nFinish  Cargo  Hose  Connection  to  ship's  manifold  N\u00b03  (White  Line)\n04\/05\/2018\n07:45  \nStart  Cargo  Hose  Connection  to  ship's  manifold  N\u00b06  (Black  Line)\n04\/05\/2018\n08:10  \nFinish  Ullages\n04\/05\/2018\n08:25  \nFinish  Cargo  Hose  Connection  to  ship's  manifold  N\u00b06  (Black  Line)\n04\/05\/2018\n08:30  \nCompleted  Calculations\n04\/05\/2018\n08:58",
+    "start_time":"07:00",
+    "end_time":"07:00",
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"Start  Flushing  Water  from  Ship  to  Shore  (White  Line)\n04\/05\/2018\n09:02  \nFinish  Flushing  Water  from  Ship  to  Shore  (White  Line)\n04\/05\/2018\n09:05",
+    "start_time":"09:02",
+    "end_time":"09:05",
+    "duration_hours":0.05,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"Start  Hose  Disconnection  from  Manifold  #  3  and  connected  to  Manifold  #  1  (White  Line)\n04\/05\/2018\n09:20  \nFinish  Hose  Disconnection  from  Manifold  #  3  and  connected  to  Manifold  #  1  (White  Line)\n04\/05\/2018\n09:42  \nCommence  Dischargie  of  GASOLINE  90\n04\/05\/2018\n19:00\n \nETC\n04\/05\/2018\n22:00\n \nETD\nOperations Report\nArrival\nEOSP\n03\/05\/2018\n23:54\nNOR  Tendered\n03\/05\/2018\n23:54\nAnchored\n04\/05\/2018\n01:40\nAuthorities  On  Board\n04\/05\/2018\n02:00\nFree  Pratique\n04\/05\/2018\n02:10\nPilot  on  Board\n04\/05\/2018\n02:00\nCommence  Maneuver\n04\/05\/2018\n05:04\nFirst  Line\n04\/05\/2018\n05:15\nAll  Fast\n04\/05\/2018\n06:16\nPilot  Disembark\n04\/05\/2018\n06:30\nCHIMBOTE\nAMAZONAS - 119\nOperations\nSailing\nFO\nVessel's Condition\nDO\nFW\nFWD\nFT\n964.99  MT\n44..14  MT\n388.00  MT\n7.26  MT\n7.59  MT\nON ARRIVAL\nFO\nDO\nFW\nFWD\nAFT\nON DEPARTURE\nTerminal\nGMT TERMINAL\nRemarks: .",
+    "start_time":"09:20",
+    "end_time":"09:42",
+    "duration_hours":0.37,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"04\/05\/2018 9:45:11\nPlace\n \nand\n \nDate\nName\n \nand\n \nsignature\n \n(Master)\nMASTER\nGrupo Transtotal, as Ship's Port Agents\n1\nV02 \/ 07-07-17\nSTATEMENT OF FACTS\nVessel's\n \nName\nPort\nArrival\nEOSP\n03\/05\/2018\n23:54\nNOR  Tendered\n03\/05\/2018\n23:54\nAnchored\n04\/05\/2018\n01:40\nAuthorities  On  Board\n04\/05\/2018\n02:00\nFree  Pratique\n04\/05\/2018\n02:10\nPilot  on  Board\n04\/05\/2018\n02:00\nCommence  Maneuver\n04\/05\/2018\n05:04\nCHIMBOTE\nAMAZONAS - 119\nOperations\nSailing\nTerminal\nGMT TERMINAL\nSTATEMENT OF FACTS\nAd\nDownload to read ad-free\n100% (1)\nPantheon Tankers Management LTD Daily Position List:\nMalta 260 L\/C 18-21\/12\n6 pages\n100% (1)\nVESSEL DAILY REPORT (Non To Noon Report\nVessels) : PW DW\n1 page\nNo ratings yet",
+    "start_time":"9:45",
+    "end_time":"23:54",
+    "duration_hours":14.15,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":null,
+    "start_time":null,
+    "end_time":null,
+    "duration_hours":null,
+    "Total Laytime (hrs)":14.9,
+    "Allowed Laytime (hrs)":72.0,
+    "Laytime Remaining (hrs)":57.1,
+    "Laytime Consumed (hrs)":14.9,
+    "Laytime Utilization (%)":20.69
+  }
+]

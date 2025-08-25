@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFIA - Statement of Facts</title>
+    <style>
+        * {
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+        
+        body {
+            background-color:white;
+            color:#333;
+            line-height:1.6;
+            padding:20px;
+            max-width:600px;
+            margin:0 auto;
+        }
+        
+        header {
+            text-align:center;
+            margin:30px 0;
+        }
+        
+        h1 {
+            font-size:28px;
+            color:#0066cc;
+            margin-bottom:10px;
+        }
+        
+        .subtitle {
+            font-size:16px;
+            color:#666;
+        }
+        
+        .card {
+            background:white;
+            border: 1px solid#ddd;
+            border-radius:6px;
+            padding:25px;
+            margin-bottom:25px;
+        }
+        
+        .upload-area {
+            border:2px dashed #ccc;
+            border-radius:6px;
+            padding:30px 15px;
+            text-align:center;
+            margin-bottom:20px;
+            cursor:pointer;
+        }
+        
+        .upload-area:hover {
+            border-color:#0066cc;
+        }
+        
+        .upload-text h3 {
+            font-size:18px;
+            margin-bottom:10px;
+            color:#333;
+        }
+        
+        .upload-text p {
+            color:#666;
+            font-size:14px;
+        }
+        
+        .file-input {
+            width:100%;
+            margin:15px 0;
+        }
+        
+        .btn {
+            background-color:#0066cc;
+            color:white;
+            border:none;
+            border-radius:4px;
+            padding:12px 20px;
+            font-size:16px;
+            cursor:pointer;
+            width:100%;
+        }
+        
+        .btn:hover {
+            background-color:#0055aa;
+        }
+        
+        .btn:disabled {
+            background-color:#999;
+            cursor:not-allowed;
+        }
+        
+        footer {
+            text-align:center;
+            margin-top:40px;
+            padding:20px 0;
+            color:#666;
+            font-size:14px;
+            border-top:1px solid #ddd;
+        }
+        
+        .message {
+            background-color:#e6f0ff;
+            padding:15px;
+            border-radius:4px;
+            margin:20px 0;
+            font-size:15px;
+            border-left:4px solid #0066cc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SOFIA</h1>
+        <p class="subtitle">Statement of Facts Analyzer</p>
+    </header>
+    
+    <div class="message">
+        Upload your Statement of Facts document for analysis and laytime calculation.
+    </div>
+    
+    <div class="card">
+        <form method="post"enctype="multipart/form-data" id="uploadForm">
+            <div class="upload-area" id="uploadArea" onclick="document.getElementById('fileInput').click()">
+                <div class="upload-text">
+                    <h3>Select Statement of Facts File</h3>
+                    <p>Click here or drag & drop your file</p>
+                </div>
+            </div>
+            
+            <input type="file" name="file" id="fileInput" class="file-input" required accept=".txt,.pdf,.csv,.docx,.xls" onchange="handleFileSelect(this.files)">
+            
+            <button type="submit" class="btn" id="submitBtn">
+                Process Document
+            </button>
+        </form>
+    </div>
+    
+    <footer>
+        <p>© 2023 SOFIA - Statement of Facts Analyzer</p>
+    </footer>
+
+    <script>
+        function handleFileSelect(files) {
+            if (files.length>0) {
+                const uploadText=document.querySelector('.upload-text');
+                uploadText.innerHTML= `
+                    <h3>${files[0].name}</h3>
+                    <p>Ready to process</p>
+                `;
+            }
+        }
+        
+        document.getElementById('uploadForm').addEventListener('submit', function(e) {
+            const fileInput=document.getElementById('fileInput');
+            if (!fileInput.files.length) {
+                e.preventDefault();
+                alert('Please select a file to upload.');
+                return;
+            }
+
+            const btn=document.getElementById('submitBtn');
+            btn.disabled=true;
+            btn.textContent='Processing...';
+        });
+    </script>
+</body>
+</html>

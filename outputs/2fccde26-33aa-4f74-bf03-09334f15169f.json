@@ -1,0 +1,112 @@
+[
+  {
+    "event":"STATEMENT OF FACTS \nMV OCEAN TRADER - VOYAGE 245 \nPORT OF SINGAPORE - 25TH AUGUST 2025 \n \nVESSEL ARRIVED AT ANCHORAGE AND DROPPED ANCHOR AT 08:00 LT ON 25TH AUGUST 2025.",
+    "start_time":"08:00",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"PILOT BOARDED AT 10:30 LT. COMMENCED SHIFTING TO BERTH",
+    "start_time":"10:30",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"AT 11:00 LT. \nVESSEL BERTHED AT 12:45 LT ALONGSIDE PIER 5.",
+    "start_time":"11:00",
+    "end_time":"12:45",
+    "duration_hours":1.75,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"AT 14:00 LT. WORK CONTINUED THROUGH THE NIGHT.",
+    "start_time":"14:00",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"LOADING WAS INTERRUPTED DUE TO RAIN FROM 02:00 LT TO 04:00 LT ON 26TH AUGUST.",
+    "start_time":"02:00",
+    "end_time":"04:00",
+    "duration_hours":2.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"COMMENCED WORK AFTER RAIN STOPPED AT 04:15 LT.",
+    "start_time":"04:15",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"COMPLETED LOADING OPERATIONS AT 18:30 LT ON 26TH AUGUST.",
+    "start_time":"18:30",
+    "end_time":null,
+    "duration_hours":0.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"COMMENCED DOCUMENTATION AND CUSTOMS CLEARANCE AT 19:00 LT. \nCOMPLETED DOCUMENTATION AT 21:00 LT. \n \nPILOT BOARDED FOR SAILING AT 22:30 LT.",
+    "start_time":"19:00",
+    "end_time":"21:00",
+    "duration_hours":2.0,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":"COMMENCED UNBERTHING AT 23:00 LT. \nVESSEL SAILED FROM PORT AT 00:45 LT",
+    "start_time":"23:00",
+    "end_time":"00:45",
+    "duration_hours":1.75,
+    "Total Laytime (hrs)":null,
+    "Allowed Laytime (hrs)":null,
+    "Laytime Remaining (hrs)":null,
+    "Laytime Consumed (hrs)":null,
+    "Laytime Utilization (%)":null
+  },
+  {
+    "event":null,
+    "start_time":null,
+    "end_time":null,
+    "duration_hours":null,
+    "Total Laytime (hrs)":7.5,
+    "Allowed Laytime (hrs)":72.0,
+    "Laytime Remaining (hrs)":64.5,
+    "Laytime Consumed (hrs)":7.5,
+    "Laytime Utilization (%)":10.42
+  }
+]
