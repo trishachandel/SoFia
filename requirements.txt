@@ -1,5 +1,7 @@
 flask
+gunicorn
 pandas
+pdfplumber
 python-docx
 docx2txt
 PyMuPDF
